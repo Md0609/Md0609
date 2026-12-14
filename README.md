@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Matias Dios - Desarrollador en formación. Estudiante de DAM, 42 Madrid. C, Java, Rust, Python, Linux y Git." width="100%"/>
+<img src="assets/header.svg" alt="Matias Dios - Desarrollador en formación. Estudiante de DAM, 42 Madrid." width="100%"/>
 
 <br/>
 
@@ -26,7 +26,7 @@
   <a href="https://github.com/Md0609/Minishell"><img src="assets/proj-minishell.svg" alt="Minishell: réplica simplificada de la terminal bash. Lenguaje C." width="49%"/></a>
   <a href="https://github.com/Md0609/Philo"><img src="assets/proj-philo.svg" alt="Philosophers: el problema de los filósofos comensales. Lenguaje C." width="49%"/></a>
   <a href="https://github.com/Md0609/Stratum-Sort"><img src="assets/proj-stratum-sort.svg" alt="Stratum-Sort: mi propio algoritmo de ordenación. Lenguaje C++." width="49%"/></a>
-  <a href="https://github.com/Md0609/get_next_line"><img src="assets/proj-get-next-line.svg" alt="get_next_line: lectura de un descriptor de fichero línea a línea. Lenguaje C." width="49%"/></a>
+  <a href="https://github.com/Md0609/kv-store"><img src="assets/proj-kv-store.svg" alt="kv-store: mini base de datos con persistencia en fichero. Lenguaje C." width="49%"/></a>
 </p>
 
 <details>
